@@ -2,14 +2,14 @@
 
 This policy explains how **It Is Done** (the "App"), operated by **Ring** (a sole proprietorship represented by Yuseung Jang, "we"), handles your information.
 
-Effective date: **2026-11-25** (previous version: 2026-11-20)
+Effective date: **2026-12-06** (previous version: 2026-11-25)
 
 ## 1. Summary
 
-- The App has **no sign-up or login.** We do not collect your name, email, phone number, location, contacts or photos.
-- Your affirmation, your name, your scene, the audio of your scene and your daily records are **stored on your iPhone.** We don't keep a copy on any server. Scene drafts are written on your device by Apple's on-device model (or by templates built into the App), so your words don't leave the device for that. (If iCloud Backup is on, this data is included in your Apple backup.)
+- The App has **no sign-up or login.** We do not collect your email, phone number, location, contacts or photos. Your name, if you give one, leaves your device only inside the scene text sent to Typecast for the voice, and only if you allow it.
+- Your affirmation, your name, your scene, the audio of your scene and your daily records are **stored on your iPhone.** We don't keep a copy on any server. (If iCloud Backup is on, this data is included in your Apple backup.)
 - Data leaves your device in only two cases, and only when you choose it:
-  1. **Your scene in a narrator's voice.** If you tap **Send and listen**, the text of your scene goes through our relay server to Typecast, a speech service run by Neosapience. Below, "scene text" means the scene and the affirmation you wrote. If you tap **Just show the text**, nothing is sent and your scene and affirmation appear as text on screen.
+  1. **Writing your scene and hearing it in a voice.** Only if you tap **Allow**: your onboarding answers (never your name) go through our relay server to Anthropic's Claude API, which writes the follow-up questions, your scene and the one-sentence affirmation you'll say each day. If your answers mention other people by name, those names are sent too; a word like “Mom” or “a friend” works just as well. Then the scene text, with your name in it if you gave one, goes to Typecast, a speech service run by Neosapience, to make the voice. Below, "scene text" means the scene and the affirmation. If you tap **Keep it on this iPhone**, nothing leaves your device: your scene is written by the on-device AI or from sentences built into the App, and it appears as text (captions) with no voice. The guide recordings built into the App are only played back on your device.
   2. **Backups you export.** In **Settings > Back Up & Restore**, exporting creates one file with your scene, records and audio, and the share sheet sends it wherever you pick (Files, AirDrop, Mail and so on). We never receive that file.
 - We don't use advertising SDKs or App Tracking Transparency, and we don't track you across other companies' apps or websites.
 - **Anonymous usage data and error reports** are sent **only if you tap Allow** in the App. If you decline, every feature and purchase works exactly the same.
@@ -23,7 +23,8 @@ Effective date: **2026-11-25** (previous version: 2026-11-20)
 | Error reports | Error name and message (only the name, if the message is long or could contain your input), code location, app and OS version | Find and fix crashes and bugs | **Only if you consented** |
 | Purchase status | Anonymous purchaser ID; purchase and subscription history (product, period, trial, renewal/cancellation status); store country | Unlock what you bought and restore purchases | When you buy or restore (independent of the consent switch) |
 | Support email | Your email address and message, plus the app version and build, iOS version, device model and language added at the bottom of the email | Answer your message | When you email us from Settings > Contact Us |
-| Scene voice | The text of your scene (written by you), its language, a random device ID used for a daily limit, your IP address | Turn your scene into an audio file saved on your device | **Only if you allow it** in the App, when your scene is first created or changes |
+| Scene writing | Your onboarding answers (what you want, the first moment it comes true, your answers to follow-up questions; never your name), language, a random device ID used for a daily limit, your IP address | Write the follow-up questions, your scene and your one-sentence daily affirmation | **Only if you allow it** in the App, while you answer during onboarding and when your scene is made |
+| Scene voice | Scene text (including your name, if you gave one), its language, a random device ID used for a daily limit, your IP address | Turn your scene into an audio file saved on your device | **Only if you allow it** in the App, when your scene is first created or changes |
 
 - Payment details (such as card numbers) are handled by Apple. We never receive them.
 - A backup file is created on your device and goes only where you send it, so we don't process it. It contains your own words and audio; keep it the way you would keep a private document.
@@ -39,11 +40,12 @@ We use the following service providers. Each protects your data under its own pr
 | RevenueCat, Inc. | Check and restore purchase status | Purchase status (section 2) | United States · when you buy or restore · encrypted over the internet | Section 4 |
 | Apple Inc. | Payments, app distribution, rating prompt | Payment and subscription data (tied to your Apple Account) | United States and others · when you pay · Apple's payment system | Per Apple's policy |
 | Google LLC (Gmail) | Receive support email | Support email (section 2) | United States and others · when you email us · email | Section 4 |
-| Neosapience, Inc. (Typecast) | Synthesize speech from your scene text | Scene text, language | Republic of Korea and others · when a scene voice is created · encrypted over the internet | Per Typecast's policy |
-| Cloudflare, Inc. | Relay server between the App and Typecast (operated by us), daily limit | Scene text (passed along, not stored); one-way hashes of the random device ID and IP with that day's count | United States and others · when a scene voice is created · encrypted over the internet | Counts: 2 days |
+| Anthropic, PBC (Claude API) | Write the follow-up questions, scene text and affirmation | Onboarding answers (section 2, never your name), language | United States and others · when questions or a scene are made · encrypted over the internet | Deleted within 30 days (section 4) |
+| Neosapience, Inc. (Typecast) | Synthesize speech from your scene text | Scene text (including your name), language | Republic of Korea and others · when a scene voice is created · encrypted over the internet | Per Typecast's policy |
+| Cloudflare, Inc. | Relay server between the App and Anthropic and Typecast (operated by us), daily limit | Onboarding answers and scene text (passed along, not stored); one-way hashes of the random device ID and IP with that day's count | United States and others · when questions, a scene or a scene voice are made · encrypted over the internet | Counts: 2 days |
 
-- Their policies: PostHog <https://posthog.com/privacy>, RevenueCat <https://www.revenuecat.com/privacy>, Apple <https://www.apple.com/legal/privacy/>, Google <https://policies.google.com/privacy>, Typecast <https://typecast.ai>, Cloudflare <https://www.cloudflare.com/privacypolicy/>
-- Our relay server does not log or store your scene text. The audio file it returns is saved only on your iPhone.
+- Their policies: PostHog <https://posthog.com/privacy>, RevenueCat <https://www.revenuecat.com/privacy>, Apple <https://www.apple.com/legal/privacy/>, Google <https://policies.google.com/privacy>, Anthropic <https://privacy.claude.com/en/articles/7996866>, Typecast <https://typecast.ai>, Cloudflare <https://www.cloudflare.com/privacypolicy/>
+- Our relay server does not log or store your answers or scene text; it only passes them to Anthropic and Typecast. The scene and audio that come back are saved only on your iPhone.
 - To keep this data from leaving your device, turn off the usage-data switch and the voice switch in Settings. Purchase status is required for paid features.
 
 ## 4. Retention and deletion
@@ -51,14 +53,14 @@ We use the following service providers. Each protects your data under its own pr
 - Anonymous usage data and error reports: kept for **1 year**, then deleted automatically in PostHog.
 - Purchase status: kept while your purchase or subscription is active and for any period required by law (e.g. 5 years for payment records under Korean consumer protection law).
 - Support emails: kept for **1 year** after we reply, then deleted.
-- Scene text: not kept by us or by the relay server. The daily counts (hashed values) are deleted automatically after **2 days**.
+- Onboarding answers and scene text: not kept by us or by the relay server. By default, Anthropic deletes API inputs and outputs automatically **within 30 days** and does not use them to train its models (content its automated systems flag for a Usage Policy violation may be kept for up to 2 years, and data may be kept longer where the law requires it). Typecast follows its own policy. The daily counts (hashed values) are deleted automatically after **2 days**.
 - Data on your device (affirmation, scene, records, audio files, consent choices) is deleted when you delete the App. A backup file you exported stays where you saved it until you delete it.
 - Deletion method: electronic files are deleted so they cannot be recovered. We keep no paper records.
 
 ## 5. Withdrawing consent and your rights
 
 - **Usage data:** In the App, go to **Settings > Send anonymous usage data** and turn it off. Sending stops immediately. Turn it back on to resume. Everything, including purchases, works the same either way.
-- **Scene voice:** In the App, go to **Settings > Voice > Use a narrator's voice** and turn it off. From then on your scene text is not sent and your scene appears as text. Everything, including purchases, works the same.
+- **Scene writing and voice:** In the App, go to **Settings > Voice > Make a spoken version** and turn it off. From then on your answers and scene text are not sent; a new scene is made on your device and appears as text, with no voice. Everything, including purchases, works the same.
 - You may ask to access, correct, delete or restrict processing of your data by emailing us (section 7). We will respond without delay (within 10 days). Because data is stored only under a random anonymous ID, we may be unable to find data that we cannot link to you. Deleting the App removes the anonymous ID from your device, so future data is not linked to past data.
 - Subscriptions are cancelled and refunded through Apple (iPhone Settings > Apple Account > Subscriptions, or Settings > Manage subscription in the App; refunds at <https://reportaproblem.apple.com>).
 

@@ -4,6 +4,6 @@ lang: es
 title: "Política de privacidad — It Is Done"
 permalink: /privacy/es/
 ---
-<nav class="langs" aria-label="Language"><a href="../?lang=en" hreflang="en">English</a> · <a href="../ko/" hreflang="ko">한국어</a> · <a href="../ja/" hreflang="ja">日本語</a> · <a href="../zh-Hant/" hreflang="zh-Hant">繁體中文</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../fr/" hreflang="fr">Français</a> · <strong>Español</strong> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../pt/" hreflang="pt">Português</a></nav>
+<nav class="langs" aria-label="Language"><a href="../?lang=en" hreflang="en">English</a> · <a href="../ko/" hreflang="ko">한국어</a> · <a href="../ja/" hreflang="ja">日本語</a> · <a href="../zh-Hant/" hreflang="zh-Hant">繁體中文</a> · <a href="../de/" hreflang="de">Deutsch</a> · <a href="../fr/" hreflang="fr">Français</a> · <strong>Español</strong> · <a href="../it/" hreflang="it">Italiano</a> · <a href="../pt/" hreflang="pt">Português</a> · <a href="../nl/" hreflang="nl">Nederlands</a> · <a href="../tr/" hreflang="tr">Türkçe</a></nav>
 
 {% include privacy-es.md %}
