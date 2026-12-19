@@ -2,14 +2,14 @@
 
 Bu politika, **Ring** (Yuseung Jang tarafından temsil edilen şahıs işletmesi, "biz") tarafından işletilen **It Is Done** ("Uygulama") uygulamasının verilerini nasıl işlediğini açıklar.
 
-Yürürlük tarihi: **2026-12-06** (önceki sürüm: 2026-11-25)
+Yürürlük tarihi: **2026-12-19** (önceki sürüm: 2026-12-06)
 
 ## 1. Özet
 
-- Uygulamada **kayıt ve giriş yoktur.** E-posta adresini, telefon numaranı, konumunu, kişilerini veya fotoğraflarını toplamayız. Adını girersen adın cihazından yalnızca ses için Typecast’e giden sahne metninin içinde ve yalnızca sen izin verirsen çıkar.
+- Uygulamada **kayıt ve giriş yoktur.** E-posta adresini, telefon numaranı, konumunu, kişilerini veya fotoğraflarını toplamayız. Uygulamaya girdiğin ad cihazından hiç çıkmaz.
 - Olumlaman, adın, sahnen, sahnenin sesi ve günlük kayıtların **iPhone’unda saklanır.** Sunucuda kopyasını tutmayız. (iCloud Yedekleme açıksa bu veriler Apple yedeğinde yer alır.)
 - Veriler cihazından yalnızca iki durumda ve yalnızca sen seçersen çıkar:
-  1. **Sahneni yazdırmak ve sesli dinlemek.** Yalnızca **İzin ver**’e dokunursan: tanıtım sırasında verdiğin cevaplar (adın asla) aktarma sunucumuz üzerinden Anthropic’in Claude API’sine gider; sonraki soruları, sahneni ve her gün söylediğin tek cümlelik olumlamayı o yazar. Cevaplarında başka birinin adını yazarsan o ad da gönderilir; ad yerine “annem” ya da “bir arkadaşım” yazman da aynı işi görür. Ardından sahne metni, girdiysen adınla birlikte, sesi oluşturmak için Neosapience’ın ses hizmeti Typecast’e gider. Aşağıda "sahne metni" sahne ve olumlama anlamına gelir. **Sadece bu iPhone’da kalsın**’a dokunursan cihazından hiçbir şey çıkmaz: sahnen cihazdaki yapay zekâ tarafından ya da Uygulamada bulunan cümlelerden yazılır ve ses olmadan metin (altyazı) olarak görünür. Uygulamada bulunan sesli yönlendirme yalnızca cihazında çalınır.
+  1. **Sahneni yazdırmak ve sesli dinlemek.** Yalnızca **Evet, oku**’ya dokunursan: tanıtım sırasında verdiğin cevaplar (adın asla) aktarma sunucumuz üzerinden Anthropic’in Claude API’sine gider; sonraki soruları, sahneni ve her gün söylediğin tek cümlelik olumlamayı o yazar. Cevaplarında başka birinin adını yazarsan o ad da gönderilir; ad yerine “annem” ya da “bir arkadaşım” yazman da aynı işi görür. Ardından sahne metni sesi oluşturmak için Neosapience’ın ses hizmeti Typecast’e gider. Aşağıda "sahne metni" sahne ve olumlama anlamına gelir. **Gönderme, cümlemi kendim yazacağım**’a dokunursan cihazından hiçbir şey çıkmaz: bir cümleyi kendin yazar, istersen kendi sesinle kaydedersin. Uygulamada kendi sesinle yaptığın kayıtlar (o anda ya da sonra) iPhone’unda kalır ve hiçbir yere yüklenmez. Uygulama mikrofon iznini yalnızca ilk kez kayıt başlattığında ister ve kaydı Ayarlar’dan silebilirsin. Uygulamada bulunan sesli yönlendirme yalnızca cihazında çalınır.
   2. **Dışa aktardığın yedekler.** **Ayarlar > Yedeği dışa / içe aktar** bölümünde dışa aktarma; sahneni, kayıtlarını ve seslerini içeren tek bir dosya oluşturur ve paylaşma menüsü onu senin seçtiğin yere gönderir (Dosyalar, AirDrop, Mail vb.). O dosya bize hiçbir zaman ulaşmaz.
 - Reklam SDK’sı ve App Tracking Transparency kullanmayız; seni başka şirketlerin uygulamalarında veya web sitelerinde izlemeyiz.
 - **Anonim kullanım verisi ve hata raporları** **yalnızca Uygulamada İzin ver’e dokunursan gönderilir.** Reddedersen tüm özellikler ve satın alımlar aynı şekilde çalışır.
@@ -24,7 +24,7 @@ Yürürlük tarihi: **2026-12-06** (önceki sürüm: 2026-11-25)
 | Satın alma durumu | Anonim alıcı kimliği; satın alma ve abonelik geçmişi (ürün, dönem, deneme, yenileme/iptal durumu); mağaza ülkesi | Satın aldığın şeyin kilidini açmak ve satın alımları geri yüklemek | Satın aldığında veya geri yüklediğinde (izin anahtarından bağımsız) |
 | Destek e-postası | E-posta adresin ve mesajın, ayrıca e-postanın sonuna eklenen uygulama sürümü ve derlemesi, iOS sürümü, cihaz modeli ve dil | Mesajını yanıtlamak | Ayarlar > Bize ulaş üzerinden bize yazdığında |
 | Sahne yazımı | Tanıtım sırasındaki cevapların (ne istediğin, gerçek olduğu ilk an, sonraki sorulara verdiğin cevaplar; adın asla), dil, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sonraki soruları, sahneni ve tek cümlelik günlük olumlamanı yazmak | **Yalnızca Uygulamada izin verirsen**, tanıtım sırasında cevap verirken ve sahnen oluşturulurken |
-| Sahne sesi | Sahne metni (girdiysen adınla birlikte), dili, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sahneni cihazında saklanan bir ses dosyasına dönüştürmek | **Yalnızca Uygulamada izin verirsen**, sahnen ilk oluşturulduğunda veya değiştiğinde |
+| Sahne sesi | Sahne metni, dili, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sahneni cihazında saklanan bir ses dosyasına dönüştürmek | **Yalnızca Uygulamada izin verirsen**, sahnen ilk oluşturulduğunda veya değiştiğinde |
 
 - Ödeme bilgileri (kart numaraları gibi) Apple tarafından işlenir. Biz bunları hiçbir zaman almayız.
 - Yedek cihazında oluşturulur ve yalnızca senin gönderdiğin yere gider, bu yüzden onu biz işlemeyiz. Kendi sözlerini ve seslerini içerir; kişisel bir belge gibi sakla.
@@ -41,7 +41,7 @@ Aşağıdaki hizmet sağlayıcılarla çalışıyoruz. Her biri verilerini kendi
 | Apple Inc. | Ödemeler, uygulama dağıtımı, değerlendirme isteği | Ödeme ve abonelik bilgileri (Apple Hesabına bağlı) | Amerika Birleşik Devletleri ve diğer ülkeler · ödeme yaptığında · Apple ödeme sistemi | Apple’ın politikasına göre |
 | Google LLC (Gmail) | Destek e-postasını almak | Destek e-postası (Bölüm 2) | Amerika Birleşik Devletleri ve diğer ülkeler · bize yazdığında · e-posta | Bölüm 4 |
 | Anthropic, PBC (Claude API) | Sonraki soruları, sahne metnini ve olumlamayı yazmak | Tanıtım sırasındaki cevaplar (Bölüm 2, adın asla), dil | Amerika Birleşik Devletleri ve diğer ülkeler · sorular veya sahne oluşturulurken · internet üzerinden şifreli | 30 gün içinde silinir (Bölüm 4) |
-| Neosapience, Inc. (Typecast) | Sahne metninden ses oluşturmak | Sahne metni (adınla birlikte), dil | Kore Cumhuriyeti ve diğer ülkeler · sahne sesi oluşturulurken · internet üzerinden şifreli | Typecast’in politikasına göre |
+| Neosapience, Inc. (Typecast) | Sahne metninden ses oluşturmak | Sahne metni, dil | Kore Cumhuriyeti ve diğer ülkeler · sahne sesi oluşturulurken · internet üzerinden şifreli | Typecast’in politikasına göre |
 | Cloudflare, Inc. | Uygulama ile Anthropic ve Typecast arasındaki aktarma sunucusu (bizim işlettiğimiz), günlük sınır | Tanıtım sırasındaki cevaplar ve sahne metni (aktarılır, saklanmaz); rastgele cihaz kimliğinin ve IP adresinin tek yönlü özetleri ve o günün sayımı | Amerika Birleşik Devletleri ve diğer ülkeler · sorular, sahne veya sahne sesi oluşturulurken · internet üzerinden şifreli | Sayımlar: 2 gün |
 
 - Politikaları: PostHog <https://posthog.com/privacy>, RevenueCat <https://www.revenuecat.com/privacy>, Apple <https://www.apple.com/legal/privacy/>, Google <https://policies.google.com/privacy>, Anthropic <https://privacy.claude.com/en/articles/7996866>, Typecast <https://typecast.ai>, Cloudflare <https://www.cloudflare.com/privacypolicy/>
@@ -54,7 +54,7 @@ Aşağıdaki hizmet sağlayıcılarla çalışıyoruz. Her biri verilerini kendi
 - Satın alma durumu: satın alımın veya aboneliğin geçerli olduğu sürece ve kanunun gerektirdiği süre boyunca saklanır (ör. Kore Elektronik Ticarette Tüketicinin Korunması Kanunu’na göre ödeme kayıtları için 5 yıl).
 - Destek e-postaları: yanıtımızdan sonra **1 yıl** saklanır, ardından silinir.
 - Tanıtım sırasındaki cevaplar ve sahne metni: ne biz ne de aktarma sunucusu saklar. Anthropic, API girdi ve çıktılarını varsayılan olarak **30 gün içinde** otomatik olarak siler ve modellerini eğitmek için kullanmaz (otomatik sistemlerinin kullanım politikası ihlali olarak işaretlediği içerik 2 yıla kadar, kanunun gerektirdiği veriler daha uzun süre saklanabilir). Typecast için kendi politikası geçerlidir. Günlük sayımlar (özet değerler) **2 gün** sonra otomatik olarak silinir.
-- Cihazındaki veriler (olumlama, sahne, kayıtlar, ses dosyaları, izin seçimlerin) Uygulamayı sildiğinde silinir. Dışa aktardığın bir yedek, sen silene kadar kaydettiğin yerde kalır.
+- Cihazındaki veriler (olumlama, sahne, kayıtlar, ses dosyaları, kendi ses kayıtların, izin seçimlerin) Uygulamayı sildiğinde silinir. Dışa aktardığın bir yedek, sen silene kadar kaydettiğin yerde kalır.
 - Silme yöntemi: elektronik dosyalar geri getirilemeyecek şekilde silinir. Kâğıt kayıt tutmayız.
 
 ## 5. İzni geri çekme ve hakların
