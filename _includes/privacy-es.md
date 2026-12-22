@@ -62,7 +62,7 @@ Utilizamos los siguientes proveedores de servicios. Cada uno protege sus datos c
 - **Datos de uso:** en la App, vaya a **Ajustes > Enviar datos de uso anónimos** y desactívelo. El envío se detiene de inmediato. Vuelva a activarlo para reanudarlo. Todo, incluidas las compras, funciona igual en ambos casos.
 - **Escritura y voz de la escena:** en la App, vaya a **Ajustes > Voz > Crear una versión hablada** y desactívelo. A partir de ese momento, sus respuestas y el texto de su escena no se envían; una escena nueva se crea en su dispositivo y aparece como texto, sin voz. Todo, incluidas las compras, funciona igual.
 - Puede solicitar el acceso, la rectificación, la supresión o la limitación del tratamiento de sus datos escribiéndonos por correo electrónico (sección 7). Responderemos sin demora (en un plazo de 10 días). Como los datos solo se guardan con un identificador anónimo aleatorio, es posible que no podamos localizar datos que no podamos vincular a usted. Al borrar la App se elimina el identificador anónimo de su dispositivo, de modo que los datos futuros no se vinculan con los anteriores.
-- Las suscripciones se cancelan y se reembolsan a través de Apple (Ajustes del iPhone > Cuenta de Apple > Suscripciones, o Ajustes > Gestionar suscripción en la App; reembolsos en <https://reportaproblem.apple.com>).
+- Las suscripciones se cancelan y se reembolsan a través de Apple (Ajustes o Configuración del iPhone > Cuenta de Apple > Suscripciones, o Ajustes > Gestionar suscripción en la App; reembolsos en <https://reportaproblem.apple.com>).
 
 ## 6. Cookies, menores y seguridad
 

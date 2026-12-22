@@ -38,7 +38,7 @@ Ci avvaliamo dei fornitori di servizi indicati di seguito. Ciascuno protegge i t
 |---|---|---|---|---|
 | PostHog, Inc. | Archiviare e analizzare dati di utilizzo anonimi ed errori | Dati di utilizzo e segnalazioni di errore (sezione 2) | Stati Uniti · durante l'uso dell'App · tramite internet, in forma cifrata | Sezione 4 |
 | RevenueCat, Inc. | Verificare e ripristinare lo stato degli acquisti | Stato degli acquisti (sezione 2) | Stati Uniti · quando acquisti o ripristini · tramite internet, in forma cifrata | Sezione 4 |
-| Apple Inc. | Pagamenti, distribuzione dell'app, richiesta di valutazione | Dati di pagamento e abbonamento (collegati al tuo Account Apple) | Stati Uniti e altri Paesi · quando paghi · sistema di pagamento di Apple | Secondo l'informativa di Apple |
+| Apple Inc. | Pagamenti, distribuzione dell'app, richiesta di valutazione | Dati di pagamento e abbonamento (collegati al tuo Apple Account) | Stati Uniti e altri Paesi · quando paghi · sistema di pagamento di Apple | Secondo l'informativa di Apple |
 | Google LLC (Gmail) | Ricevere le email all'assistenza | Email all'assistenza (sezione 2) | Stati Uniti e altri Paesi · quando ci scrivi · email | Sezione 4 |
 | Anthropic, PBC (API Claude) | Scrivere le domande di approfondimento, il testo della scena e l'affermazione | Risposte iniziali (sezione 2, mai il tuo nome), lingua | Stati Uniti e altri Paesi · quando vengono create domande o una scena · tramite internet, in forma cifrata | Cancellati entro 30 giorni (sezione 4) |
 | Neosapience, Inc. (Typecast) | Sintetizzare la voce a partire dal testo della scena | Testo della scena, lingua | Repubblica di Corea e altri Paesi · quando viene creata la voce di una scena · tramite internet, in forma cifrata | Secondo l'informativa di Typecast |
@@ -62,7 +62,7 @@ Ci avvaliamo dei fornitori di servizi indicati di seguito. Ciascuno protegge i t
 - **Dati di utilizzo:** nell'App, vai in **Impostazioni > Invia dati di utilizzo anonimi** e disattivalo. L'invio si interrompe subito. Riattivalo per riprendere. Tutto, compresi gli acquisti, funziona allo stesso modo in entrambi i casi.
 - **Scrittura e voce della scena:** nell'App, vai in **Impostazioni > Voce > Crea una versione parlata** e disattivalo. Da quel momento le tue risposte e il testo della scena non vengono inviati; una nuova scena viene creata sul dispositivo e compare come testo, senza voce. Tutto, compresi gli acquisti, funziona allo stesso modo.
 - Puoi chiedere di accedere ai tuoi dati, rettificarli, cancellarli o limitarne il trattamento scrivendoci via email (sezione 7). Ti risponderemo senza ritardo (entro 10 giorni). Poiché i dati sono conservati solo con un ID anonimo casuale, potremmo non riuscire a trovare dati che non possiamo ricondurre a te. Eliminando l'App, l'ID anonimo viene rimosso dal tuo dispositivo, quindi i dati futuri non saranno collegati a quelli passati.
-- Disdette e rimborsi degli abbonamenti passano da Apple (Impostazioni dell'iPhone > Account Apple > Abbonamenti, oppure Impostazioni > Gestisci abbonamento nell'App; rimborsi su <https://reportaproblem.apple.com>).
+- Disdette e rimborsi degli abbonamenti passano da Apple (Impostazioni dell'iPhone > Apple Account > Abbonamenti, oppure Impostazioni > Gestisci abbonamento nell'App; rimborsi su <https://reportaproblem.apple.com>).
 
 ## 6. Cookie, minori, sicurezza
 
