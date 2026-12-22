@@ -2,11 +2,11 @@
 
 Bu politika, **Ring** (Yuseung Jang tarafından temsil edilen şahıs işletmesi, "biz") tarafından işletilen **It Is Done** ("Uygulama") uygulamasının verilerini nasıl işlediğini açıklar.
 
-Yürürlük tarihi: **2026-12-19** (önceki sürüm: 2026-12-06)
+Yürürlük tarihi: **2026-12-23** (önceki sürüm: 2026-12-19)
 
 ## 1. Özet
 
-- Uygulamada **kayıt ve giriş yoktur.** E-posta adresini, telefon numaranı, konumunu, kişilerini veya fotoğraflarını toplamayız. Uygulamaya girdiğin ad cihazından hiç çıkmaz.
+- Uygulamada **kayıt ve giriş yoktur.** E-posta adresini, telefon numaranı, konumunu, kişilerini veya fotoğraflarını toplamayız. Uygulamaya girdiğin ad cihazından hiç çıkmaz. Tek istisna: bir cevapta ‘(benim adım)’ gibi bir ad yeri yazarsan uygulama adını oraya koyar ve o sahne metni aşağıdaki 1. maddede anlatıldığı gibi gönderilir.
 - Olumlaman, adın, sahnen, sahnenin sesi ve günlük kayıtların **iPhone’unda saklanır.** Sunucuda kopyasını tutmayız. (iCloud Yedekleme açıksa bu veriler Apple yedeğinde yer alır.)
 - Veriler cihazından yalnızca iki durumda ve yalnızca sen seçersen çıkar:
   1. **Sahneni yazdırmak ve sesli dinlemek.** Yalnızca **Evet, oku**’ya dokunursan: tanıtım sırasında verdiğin cevaplar (adın asla) aktarma sunucumuz üzerinden Anthropic’in Claude API’sine gider; sonraki soruları, sahneni ve her gün söylediğin tek cümlelik olumlamayı o yazar. Cevaplarında başka birinin adını yazarsan o ad da gönderilir; ad yerine “annem” ya da “bir arkadaşım” yazman da aynı işi görür. Ardından sahne metni sesi oluşturmak için Neosapience’ın ses hizmeti Typecast’e gider. Aşağıda "sahne metni" sahne ve olumlama anlamına gelir. **Gönderme, cümlemi kendim yazacağım**’a dokunursan cihazından hiçbir şey çıkmaz: bir cümleyi kendin yazar, istersen kendi sesinle kaydedersin. Uygulamada kendi sesinle yaptığın kayıtlar (o anda ya da sonra) iPhone’unda kalır ve hiçbir yere yüklenmez. Uygulama mikrofon iznini yalnızca ilk kez kayıt başlattığında ister ve kaydı Ayarlar’dan silebilirsin. Uygulamada bulunan sesli yönlendirme yalnızca cihazında çalınır.
@@ -23,7 +23,7 @@ Yürürlük tarihi: **2026-12-19** (önceki sürüm: 2026-12-06)
 | Hata raporları | Hatanın adı ve mesajı (mesaj uzunsa veya girdiğin bir şeyi içerebilecekse yalnızca adı), koddaki yeri, uygulama ve işletim sistemi sürümü | Çökmeleri ve hataları bulup düzeltmek | **Yalnızca iznin varsa** |
 | Satın alma durumu | Anonim alıcı kimliği; satın alma ve abonelik geçmişi (ürün, dönem, deneme, yenileme/iptal durumu); mağaza ülkesi | Satın aldığın şeyin kilidini açmak ve satın alımları geri yüklemek | Satın aldığında veya geri yüklediğinde (izin anahtarından bağımsız) |
 | Destek e-postası | E-posta adresin ve mesajın, ayrıca e-postanın sonuna eklenen uygulama sürümü ve derlemesi, iOS sürümü, cihaz modeli ve dil | Mesajını yanıtlamak | Ayarlar > Bize ulaş üzerinden bize yazdığında |
-| Sahne yazımı | Tanıtım sırasındaki cevapların (ne istediğin, gerçek olduğu ilk an, sonraki sorulara verdiğin cevaplar; adın asla), dil, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sonraki soruları, sahneni ve tek cümlelik günlük olumlamanı yazmak | **Yalnızca Uygulamada izin verirsen**, tanıtım sırasında cevap verirken ve sahnen oluşturulurken |
+| Sahne yazımı | Tanıtım sırasındaki cevapların (ne istediğin, gerçekleşince ilk yapmak istediğin şey, seçtiğin duygu sözcükleri, gerçekleştiğinde ağzından çıkan ilk söz, sonraki sorulara verdiğin cevaplar ve bu habere en çok sevinecek kişi (ona nasıl sesleniyorsan, ör. “Annem”) ile ondan duyduğun sözler; adın asla), dil, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sonraki soruları, sahneni ve tek cümlelik günlük olumlamanı yazmak | **Yalnızca Uygulamada izin verirsen**, tanıtım sırasında cevap verirken ve sahnen oluşturulurken |
 | Sahne sesi | Sahne metni, dili, günlük sınır için rastgele bir cihaz kimliği, IP adresin | Sahneni cihazında saklanan bir ses dosyasına dönüştürmek | **Yalnızca Uygulamada izin verirsen**, sahnen ilk oluşturulduğunda veya değiştiğinde |
 
 - Ödeme bilgileri (kart numaraları gibi) Apple tarafından işlenir. Biz bunları hiçbir zaman almayız.

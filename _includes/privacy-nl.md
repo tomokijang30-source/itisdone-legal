@@ -2,11 +2,11 @@
 
 Dit beleid legt uit hoe **It Is Done** (de "App"), beheerd door **Ring** (een eenmanszaak, vertegenwoordigd door Yuseung Jang, "wij"), met je gegevens omgaat.
 
-Ingangsdatum: **2026-12-19** (vorige versie: 2026-12-06)
+Ingangsdatum: **2026-12-23** (vorige versie: 2026-12-19)
 
 ## 1. Samenvatting
 
-- De App heeft **geen registratie en geen inlog.** We verzamelen je e-mailadres, telefoonnummer, locatie, contacten of foto's niet. De naam die je in de App opgeeft, verlaat je apparaat nooit.
+- De App heeft **geen registratie en geen inlog.** We verzamelen je e-mailadres, telefoonnummer, locatie, contacten of foto's niet. De naam die je in de App opgeeft, verlaat je apparaat nooit. Enige uitzondering: als je in een antwoord zelf een plek voor je naam typt, zoals ‘(mijn naam)’, zet de App je naam daar neer, en die scènetekst wordt verstuurd zoals beschreven in punt 1 hieronder.
 - Je affirmatie, je naam, je scène, de audio van je scène en je dagelijkse gegevens worden **op je iPhone opgeslagen.** We bewaren geen kopie op een server. (Staat iCloud-reservekopie aan, dan zitten deze gegevens in je Apple-reservekopie.)
 - Gegevens verlaten je apparaat in maar twee gevallen, en alleen als jij daarvoor kiest:
   1. **Je scène schrijven en met een stem horen.** Alleen als je op **Ja, lees hem voor** tikt: je antwoorden tijdens de onboarding (nooit je naam) gaan via onze relayserver naar de Claude API van Anthropic, die de vervolgvragen schrijft, je scène en de affirmatie van één zin die je elke dag zegt. Als je in je antwoorden andere mensen bij naam noemt, gaan die namen ook mee; een woord als ‘mama’ of ‘een vriendin’ werkt net zo goed. Daarna gaat de scènetekst naar Typecast, een spraakdienst van Neosapience, om de stem te maken. Hieronder betekent "scènetekst" de scène en de affirmatie. Tik je op **Niets versturen, ik schrijf zelf**, dan verlaat er niets je apparaat: je schrijft zelf een zin en kunt die met je eigen stem opnemen. Opnamen van je eigen stem die je in de App maakt (op dat moment of later) blijven op je iPhone en worden nooit geüpload. De App vraagt pas om toegang tot de microfoon als je voor het eerst een opname start, en je kunt de opname verwijderen in Instellingen. De ingesproken begeleiding die in de App zit, wordt alleen op je apparaat afgespeeld.
@@ -23,7 +23,7 @@ Ingangsdatum: **2026-12-19** (vorige versie: 2026-12-06)
 | Foutrapporten | Naam en melding van de fout (alleen de naam als de melding lang is of je invoer zou kunnen bevatten), plek in de code, app- en besturingssysteemversie | Crashes en fouten vinden en oplossen | **Alleen met je toestemming** |
 | Aankoopstatus | Anonieme koper-ID; aankoop- en abonnementsgeschiedenis (product, periode, proefperiode, status van verlenging/opzegging); land van de store | Ontgrendelen wat je hebt gekocht en aankopen herstellen | Als je koopt of herstelt (los van de toestemmingsschakelaar) |
 | Support-e-mail | Je e-mailadres en bericht, plus de app-versie en build, iOS-versie, apparaatmodel en taal die onderaan de e-mail worden toegevoegd | Je bericht beantwoorden | Als je ons mailt via Instellingen > Neem contact op |
-| Scène schrijven | Je antwoorden tijdens de onboarding (waar je naar verlangt, het eerste moment dat het waar wordt, je antwoorden op vervolgvragen; nooit je naam), taal, een willekeurige apparaat-ID voor een daglimiet, je IP-adres | De vervolgvragen, je scène en je dagelijkse affirmatie van één zin schrijven | **Alleen als je het in de App toestaat**, terwijl je tijdens de onboarding antwoordt en wanneer je scène wordt gemaakt |
+| Scène schrijven | Je antwoorden tijdens de onboarding (waar je naar verlangt, wat je als eerste wilt doen als het zover is, de gevoelswoorden die je kiest, je eerste woorden als het gebeurt, je antwoorden op vervolgvragen en de persoon die het blijst zou zijn (zoals je diegene noemt, bijv. “Mama”) met de woorden die je hoort; nooit je naam), taal, een willekeurige apparaat-ID voor een daglimiet, je IP-adres | De vervolgvragen, je scène en je dagelijkse affirmatie van één zin schrijven | **Alleen als je het in de App toestaat**, terwijl je tijdens de onboarding antwoordt en wanneer je scène wordt gemaakt |
 | Scènestem | Scènetekst, de taal ervan, een willekeurige apparaat-ID voor een daglimiet, je IP-adres | Je scène omzetten in een audiobestand dat op je apparaat wordt opgeslagen | **Alleen als je het in de App toestaat**, wanneer je scène voor het eerst wordt gemaakt of verandert |
 
 - Betaalgegevens (zoals kaartnummers) worden door Apple verwerkt. Wij ontvangen ze nooit.

@@ -2,11 +2,11 @@
 
 Esta política explica como o **It Is Done** (o "App"), operado pela **Ring** (empresa individual representada por Yuseung Jang, "nós"), trata as suas informações.
 
-Data de vigência: **2026-12-19** (versão anterior: 2026-12-06)
+Data de vigência: **2026-12-23** (versão anterior: 2026-12-19)
 
 ## 1. Resumo
 
-- O App **não tem cadastro nem login.** Não coletamos seu e-mail, número de telefone, localização, contatos ou fotos. O nome que você informa no App nunca sai do aparelho.
+- O App **não tem cadastro nem login.** Não coletamos seu e-mail, número de telefone, localização, contatos ou fotos. O nome que você informa no App nunca sai do aparelho. Única exceção: se você escrever em uma resposta um marcador como “(meu nome)”, o App coloca o seu nome ali, e esse texto da cena é enviado como descrito no item 1 abaixo.
 - Sua afirmação, seu nome, sua cena, o áudio da sua cena e seus registros diários ficam **armazenados no seu iPhone.** Não mantemos cópia em nenhum servidor. (Se o Backup do iCloud estiver ativado, esses dados entram no seu backup da Apple.)
 - Os dados só saem do seu aparelho em dois casos, e apenas quando você escolhe:
   1. **Escrever sua cena e ouvi-la em voz.** Só se você tocar em **Sim, leia para mim**: suas respostas iniciais (nunca seu nome) passam pelo nosso servidor intermediário e chegam à API Claude da Anthropic, que escreve as perguntas de acompanhamento, sua cena e a afirmação de uma frase que você vai dizer todo dia. Se suas respostas mencionarem outras pessoas pelo nome, esses nomes também são enviados; uma palavra como “mãe” ou “uma amiga” funciona do mesmo jeito. Depois, o texto da cena vai para a Typecast, um serviço de síntese de voz operado pela Neosapience, para criar a voz. A partir daqui, "texto da cena" significa a cena e a afirmação. Se você tocar em **Não enviar, vou escrever minha frase**, nada sai do seu aparelho: você mesmo escreve uma frase e, se quiser, grava com a sua voz. As gravações da sua voz feitas no App (nesse momento ou depois) ficam no seu iPhone e nunca são enviadas. O App só pede acesso ao microfone quando você inicia uma gravação pela primeira vez, e você pode apagar a gravação em Ajustes. As gravações de orientação incluídas no App são apenas reproduzidas no seu aparelho.
@@ -23,7 +23,7 @@ Data de vigência: **2026-12-19** (versão anterior: 2026-12-06)
 | Relatórios de erro | Nome e mensagem do erro (só o nome, se a mensagem for longa ou puder conter o que você digitou), local no código, versão do app e do sistema | Encontrar e corrigir travamentos e bugs | **Só com o seu consentimento** |
 | Status de compra | ID anônimo de comprador; histórico de compras e assinaturas (produto, período, teste, status de renovação/cancelamento); país da loja | Liberar o que você comprou e restaurar compras | Quando você compra ou restaura (independentemente da chave de consentimento) |
 | E-mail de suporte | Seu endereço de e-mail e sua mensagem, além da versão e build do app, versão do iOS, modelo do aparelho e idioma adicionados ao final do e-mail | Responder à sua mensagem | Quando você nos escreve em Ajustes > Fale conosco |
-| Escrita da cena | Suas respostas iniciais (o que você deseja, o primeiro momento em que isso se realiza, suas respostas às perguntas de acompanhamento; nunca seu nome), idioma, um ID aleatório do aparelho usado para o limite diário, seu endereço IP | Escrever as perguntas de acompanhamento, sua cena e sua afirmação diária de uma frase | **Só se você permitir** no App, enquanto responde no início e quando a cena é criada |
+| Escrita da cena | Suas respostas iniciais (o que você deseja, a primeira coisa que quer fazer quando acontecer, as palavras de sentimento que você escolhe, suas primeiras palavras quando acontecer, suas respostas às perguntas de acompanhamento e a pessoa que ficaria mais feliz (como você a chama, por ex. “Mãe”) com as palavras que você ouve dela; nunca seu nome), idioma, um ID aleatório do aparelho usado para o limite diário, seu endereço IP | Escrever as perguntas de acompanhamento, sua cena e sua afirmação diária de uma frase | **Só se você permitir** no App, enquanto responde no início e quando a cena é criada |
 | Voz da cena | O texto da cena, o idioma, um ID aleatório do aparelho usado para o limite diário, seu endereço IP | Transformar sua cena em um arquivo de áudio salvo no seu aparelho | **Só se você permitir** no App, quando a cena é criada pela primeira vez ou muda |
 
 - Os dados de pagamento (como números de cartão) são tratados pela Apple. Nós nunca os recebemos.

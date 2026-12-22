@@ -2,11 +2,11 @@
 
 This policy explains how **It Is Done** (the "App"), operated by **Ring** (a sole proprietorship represented by Yuseung Jang, "we"), handles your information.
 
-Effective date: **2026-12-19** (previous version: 2026-12-06)
+Effective date: **2026-12-23** (previous version: 2026-12-19)
 
 ## 1. Summary
 
-- The App has **no sign-up or login.** We do not collect your email, phone number, location, contacts or photos. The name you enter in the App never leaves your device.
+- The App has **no sign-up or login.** We do not collect your email, phone number, location, contacts or photos. The name you enter in the App never leaves your device. The one exception: if you type a placeholder such as "(my name)" in an answer, the App puts your name there, and that scene text is sent as described in item 1 below.
 - Your affirmation, your name, your scene, the audio of your scene and your daily records are **stored on your iPhone.** We don't keep a copy on any server. (If iCloud Backup is on, this data is included in your Apple backup.)
 - Data leaves your device in only two cases, and only when you choose it:
   1. **Writing your scene and hearing it in a voice.** Only if you tap **Yes, read it to me**: your onboarding answers (never your name) go through our relay server to Anthropic's Claude API, which writes the follow-up questions, your scene and the one-sentence affirmation you'll say each day. If your answers mention other people by name, those names are sent too; a word like “Mom” or “a friend” works just as well. Then the scene text goes to Typecast, a speech service run by Neosapience, to make the voice. Below, "scene text" means the scene and the affirmation. If you tap **Don’t send, I’ll write my own line**, nothing leaves your device: you write one line yourself and, if you like, record it in your own voice. Any recording of your own voice made in the App, then or later, stays on your iPhone and is never uploaded. The App asks for microphone access only when you first start a recording, and you can delete the recording in Settings. The guide recordings built into the App are only played back on your device.
@@ -23,7 +23,7 @@ Effective date: **2026-12-19** (previous version: 2026-12-06)
 | Error reports | Error name and message (only the name, if the message is long or could contain your input), code location, app and OS version | Find and fix crashes and bugs | **Only if you consented** |
 | Purchase status | Anonymous purchaser ID; purchase and subscription history (product, period, trial, renewal/cancellation status); store country | Unlock what you bought and restore purchases | When you buy or restore (independent of the consent switch) |
 | Support email | Your email address and message, plus the app version and build, iOS version, device model and language added at the bottom of the email | Answer your message | When you email us from Settings > Contact Us |
-| Scene writing | Your onboarding answers (what you want, the first moment it comes true, your answers to follow-up questions; never your name), language, a random device ID used for a daily limit, your IP address | Write the follow-up questions, your scene and your one-sentence daily affirmation | **Only if you allow it** in the App, while you answer during onboarding and when your scene is made |
+| Scene writing | Your onboarding answers (what you want, the first thing you want to do once it happens, the feeling words you pick, your first words when it happens, your answers to follow-up questions, and the person who would be happiest to hear the news (as you call them, such as "Mom") with the words you hear them say; never your name), language, a random device ID used for a daily limit, your IP address | Write the follow-up questions, your scene and your one-sentence daily affirmation | **Only if you allow it** in the App, while you answer during onboarding and when your scene is made |
 | Scene voice | Scene text, its language, a random device ID used for a daily limit, your IP address | Turn your scene into an audio file saved on your device | **Only if you allow it** in the App, when your scene is first created or changes |
 
 - Payment details (such as card numbers) are handled by Apple. We never receive them.
